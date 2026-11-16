@@ -1,1 +1,1 @@
-# Sentinel-mm
+mm-software-solutions
